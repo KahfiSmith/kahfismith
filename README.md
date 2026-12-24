@@ -4,9 +4,9 @@
   style="width:200px;"
 >
 </h1> --> 
-<h3 align="left">I'm a frontend web developer based in Surabaya, Indonesia</h3>
+<h3 align="left">I'm a fullstack web developer based in Surabaya, Indonesia</h3>
 <div align="left"> 
- 🐋 I’m currently exploring ASP.NET & Rust
+ 🐋 I’m currently exploring Go & Rust
  </div>
 <h3 align="left">Connect with me</h4>
 <div align="left"> 
